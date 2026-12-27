@@ -8,7 +8,7 @@ services:
     healthCheckPath: /health
     envVars:
       - key: API_URL
-        value: https://kunan.profito.io/api/asistencia-personal-biometrico/notificar
+        value: https://apu-torrechayoc.profito.io/api/asistencia-personal-biometrico/notificar
       - key: MODO_HISTORICO
         value: "false"
       - key: DATA_DIR
